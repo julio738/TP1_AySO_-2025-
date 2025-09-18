@@ -1,0 +1,4 @@
+“comando_dump_net”
+comando para realizar dump traffic
+
+sudo tcpdump
